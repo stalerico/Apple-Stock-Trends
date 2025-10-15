@@ -7,6 +7,12 @@ from torch.utils.data import Dataset, DataLoader
 import torch.nn as nn #nn layers and losses
 import numpy as np
 
+
+
+# p.s: all comments are my own for my own reference and knowledge.
+
+
+
 df = yf.download("AAPL", start="2020-01-01", end="2024-01-01", auto_adjust=False)
 # print(df.head())
 
